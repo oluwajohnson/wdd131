@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore selected Nigerian renewable energy programmes and find official resources for further information.">
+  <meta name="author" content="WDD131 Student">
+  <meta name="theme-color" content="#145A32">
+  <title>Projects in Nigeria | Naija Renewable Energy Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="Naija Renewable Energy Guide home">
+      <span class="logo" aria-hidden="true">NRE</span>
+      <span class="brand-copy"><strong>Naija Renewable</strong><small>ENERGY GUIDE</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav"><span></span><span></span><span></span></button>
+    <nav id="primaryNav" class="primary-nav" aria-label="Main navigation"><ul><li><a href="index.html">Home</a></li>
+<li><a href="solar.html">Solar energy</a></li>
+<li><a href="mini-grids.html">Mini-grids</a></li>
+<li><a href="projects.html" aria-current="page">Projects</a></li>
+<li><a href="benefits.html">Benefits</a></li>
+<li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-hero"><p class="eyebrow">NIGERIAN ENERGY LANDSCAPE</p><h1>Projects and programmes</h1><p>Explore examples of public programmes supporting distributed renewable energy and electricity access.</p></section>
+<section class="section-wrap"><div class="section-heading"><p class="eyebrow">PROGRAMME EXPLORER</p><h2>Explore selected initiatives</h2><p class="lead">Use the filter to browse the programme summaries.</p></div><div class="filter-bar"><label for="projectFilter">Filter programmes</label><select id="projectFilter"><option value="all">All programmes</option><option value="mini-grid">Mini-grid</option><option value="standalone-solar">Standalone solar</option><option value="public-facilities">Public facilities</option></select></div><div id="projectCards" class="project-grid" aria-live="polite"></div></section>
+<section class="section-wrap source-panel"><h2>Where to find reliable project information</h2><p>Programme scope, targets and implementation status can change. Use the official programme and regulator pages below for current information.</p><div class="resource-list"><a href="https://nep.rea.gov.ng/dares.html" target="_blank" rel="noopener"><strong>DARES — REA / NEP</strong><span>Project objectives, components and published targets.</span></a><a href="https://rea.gov.ng/about" target="_blank" rel="noopener"><strong>Rural Electrification Agency</strong><span>Agency mandate and national electrification programmes.</span></a><a href="https://www.worldbank.org/en/news/press-release/2023/12/15/nigeria-to-expand-access-to-clean-energy-for-17-5-million-people" target="_blank" rel="noopener"><strong>World Bank — Nigeria DARES</strong><span>Project approval and financing overview.</span></a></div></section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div><a class="footer-brand" href="index.html">Naija Renewable Energy Guide</a><p>Clear, beginner-friendly information about renewable energy in Nigeria.</p></div>
+    <div class="footer-links"><strong>Explore</strong><a href="solar.html">Solar energy</a><a href="mini-grids.html">Mini-grids</a><a href="projects.html">Nigerian projects</a><a href="benefits.html">Benefits</a></div>
+    <div class="footer-links"><strong>Learn more</strong><a href="https://rea.gov.ng/" target="_blank" rel="noopener">Rural Electrification Agency ↗</a><a href="https://nerc.gov.ng/" target="_blank" rel="noopener">Nigerian Electricity Regulatory Commission ↗</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="currentYear"></span> Naija Renewable Energy Guide</span><span>Educational project · WDD131</span></div>
+</footer>
+</body>
+</html>
